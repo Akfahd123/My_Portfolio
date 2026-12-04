@@ -3,12 +3,12 @@ import type { Project, SkillCategory, TimelineItem } from '../types';
 export const PERSONAL_INFO = {
   name: "Aakif Ahamed",
   role: "Computer Science Undergraduate | Aspiring Full-Stack Developer",
-  tagline: "Bridging creative ideas and rock-solid code to build impactful, scalable web applications.",
+  tagline: "Bridging creative ideas and solid engineering with AI-powered innovation to build impactful, scalable web applications and intelligent real-world solutions.",
   shortBio: "I'm a passionate Computer Science graduate with a strong interest in building innovative and user-friendly digital solutions. I enjoy turning ideas into practical applications, exploring new technologies, and continuously improving my skills to create meaningful software experiences.",
   email: "aakifahmd2002@gmail.com",
   github: "https://github.com/Akfahd123",
   githubUsername: "Akfahd123",
-  linkedin: "https://www.linkedin.com/in/aakif-ahamed/",
+  linkedin: "https://www.linkedin.com/in/aakifahamed123/",
   linkedinName: "Aakif Ahamed",
   location: "Sri Lanka",
   status: "Available for internships & junior developer roles",
@@ -68,91 +68,87 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: "devconnect",
-    title: "DevConnect - Developer Community & Collab Hub",
-    tagline: "Full-stack social platform enabling developers to share projects and collaborate",
-    description: "A comprehensive MERN stack platform where developers create profiles, showcase portfolios, publish code snippets, and discover fellow collaborators. Features real-time notifications, modular discussions, and responsive glassmorphism UI.",
-    tags: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "JWT"],
+    id: "doxmind-ai",
+    title: "DoxMind AI (DocAI) – AI-Powered Document Intelligence & RAG System",
+    tagline: "Individual full-stack AI document intelligence and Retrieval-Augmented Generation platform",
+    description: "Developed a full-stack AI-powered document intelligence platform using React 19, FastAPI, and Google Gemini 2.5 Flash. Enables semantic search across PDF, DOCX, TXT, and Markdown files with streaming RAG responses, page-level citations, and map-reduce summarization.",
+    tags: ["React 19", "FastAPI", "Gemini 2.5 Flash", "ChromaDB", "Sentence Transformers", "Docker"],
     features: [
-      "Custom JWT authentication with protected routes and role permissions",
-      "Dynamic feed with like, comment, and bookmark features",
-      "Interactive profile page with skill badges and GitHub links",
-      "Mobile-first responsive layout with dark/light theme synergy"
+      "Document processing and semantic search via ChromaDB and Sentence Transformers (PDF, DOCX, TXT, MD)",
+      "Retrieval-Augmented Generation (RAG) with streaming responses and page-level source citations",
+      "Map-reduce document summarization with short, detailed, and key takeaway formats",
+      "Containerized with Docker and Docker Compose for simplified deployment"
     ],
-    githubUrl: "https://github.com/Akfahd123/devconnect-mern",
-    liveUrl: "https://devconnect-demo.vercel.app",
+    githubUrl: "https://github.com/Akfahd123",
     featured: true,
     category: "Full-Stack",
     stats: [
-      { label: "Architecture", value: "REST API + MERN" },
+      { label: "AI Engine", value: "Gemini 2.5 Flash" },
+      { label: "Vector DB", value: "ChromaDB" },
+      { label: "Deployment", value: "Docker Compose" }
+    ]
+  },
+  {
+    id: "twintec",
+    title: "TwinTec – Vocational Training Center App & Website",
+    tagline: "Collaborative mobile application and web platform for a vocational training center",
+    description: "Collaborated with a team to develop a cross-platform mobile application and web platform for a vocational training center using React Native, Expo, TypeScript, and Node.js. Built Express.js backend services with MongoDB Atlas and Mongoose, featuring role-based access control for administrators, instructors, and students.",
+    tags: ["React Native", "Expo", "TypeScript", "Node.js", "Express.js", "MongoDB Atlas", "Axios"],
+    features: [
+      "JWT-based authentication with bcrypt password hashing",
+      "Role-based access control for administrators, instructors, and students",
+      "Backend services powered by Express.js, MongoDB Atlas, and Mongoose",
+      "Frontend-backend integration via Axios and React Context auth state"
+    ],
+    githubUrl: "https://github.com/Akfahd123",
+    featured: true,
+    category: "Full-Stack",
+    stats: [
+      { label: "Platform", value: "Mobile & Web" },
       { label: "DB Engine", value: "MongoDB Atlas" },
-      { label: "Auth", value: "JWT Tokens" }
+      { label: "Auth", value: "JWT + RBAC" }
     ]
   },
   {
-    id: "inventorypro",
-    title: "InventoryPro - Smart Stock & Warehouse Manager",
-    tagline: "Relational database driven inventory control and reporting dashboard",
-    description: "A robust inventory management system powered by a normalized MySQL schema and Express backend. Offers real-time stock tracking, low inventory alerts, automated purchase order drafts, and visual analytics.",
-    tags: ["React", "MySQL", "Express.js", "Node.js", "Tailwind CSS", "Recharts"],
+    id: "jewelry-pos",
+    title: "Jewelry Shop Website & Point-of-Sale (POS) System",
+    tagline: "Individual full-stack jewelry shop management website and POS system",
+    description: "Independently designed and developed a jewelry shop management website and POS system using React, Node.js, and Express.js. Built dedicated interfaces for Billing, Inventory, Customers, Reports, and Settings with Vite API proxying and SQLite persistence.",
+    tags: ["React", "Vite", "Node.js", "Express.js", "SQLite (node:sqlite)", "CSS"],
     features: [
-      "Normalized relational schema optimized for high transaction throughput",
-      "Interactive data tables with multi-column filtering, search, and pagination",
-      "Automated low-stock warning indicators and batch status updates",
-      "Exportable PDF/CSV sales reports and supplier tracking"
+      "Dedicated interfaces for Billing, Inventory, Customers, Reports, and Settings",
+      "Backend REST API services built with Node.js and Express.js",
+      "Lightweight local data management using Node.js built-in node:sqlite module",
+      "Configured Vite development/build pipeline with frontend-to-backend API proxying"
     ],
-    githubUrl: "https://github.com/Akfahd123/inventorypro-mysql",
-    liveUrl: "https://inventorypro-demo.vercel.app",
-    featured: true,
-    category: "Database / API",
-    stats: [
-      { label: "Database", value: "MySQL Relational" },
-      { label: "Tables", value: "12+ Linked Entities" },
-      { label: "Performance", value: "<150ms Queries" }
-    ]
-  },
-  {
-    id: "nexusmart",
-    title: "NexusMart - Modern E-Commerce Platform",
-    tagline: "Feature-packed digital storefront with cart management and product filters",
-    description: "A full-scale shopping experience showcasing state management, categorized product catalogs, dynamic search with debouncing, cart persistence, and a streamlined mock checkout workflow.",
-    tags: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Context API"],
-    features: [
-      "Cart state synchronization with localStorage persistence",
-      "Multi-criteria filtering by category, price range, and rating",
-      "Product showcase with image carousels and stock badges",
-      "Mock order placement with confirmation receipts and status timeline"
-    ],
-    githubUrl: "https://github.com/Akfahd123/nexusmart-store",
-    liveUrl: "https://nexusmart-store.vercel.app",
+    githubUrl: "https://github.com/Akfahd123",
     featured: true,
     category: "Full-Stack",
     stats: [
-      { label: "State", value: "Context + Hooks" },
-      { label: "Catalog", value: "Dynamic CRUD" },
-      { label: "Design", value: "Tailwind UI" }
+      { label: "Type", value: "POS & Web App" },
+      { label: "Database", value: "node:sqlite" },
+      { label: "Modules", value: "5 Core Views" }
     ]
   },
   {
-    id: "taskflow",
-    title: "TaskFlow - Agile Kanban & Sprint Board",
-    tagline: "Intuitive task management with interactive drag-and-drop workflow",
-    description: "A productivity board designed for sprint planning and personal goal tracking. Built with React and TypeScript, emphasizing clean code, keyboard accessibility, and snappy local state updates.",
-    tags: ["React", "TypeScript", "Tailwind CSS", "Local Storage", "Framer Motion"],
+    id: "lms-opensource",
+    title: "Learning Management System (LMS)",
+    tagline: "Collaborative open-source web-based educational platform",
+    description: "Collaborated with colleagues to develop a web-based Learning Management System using HTML, CSS, and JavaScript. Focused on creating a responsive, accessible, and user-friendly interface for an educational platform.",
+    tags: ["HTML5", "CSS3", "JavaScript", "Responsive UI", "Open Source"],
     features: [
-      "Drag-and-drop task status progression (To Do, In Progress, Done)",
-      "Priority color tags, deadline countdowns, and subtask checklists",
-      "Full keyboard navigation and clear contrast accessibility",
-      "Zero dependency offline-first data backup"
+      "Structured semantic frontend interfaces built with HTML5",
+      "Clean, responsive styling and layout presentation using CSS3",
+      "Interactive client-side functionality powered by vanilla JavaScript",
+      "Collaborative team workflow focused on usability and educational UX"
     ],
-    githubUrl: "https://github.com/Akfahd123/taskflow-board",
-    liveUrl: "https://taskflow-demo.vercel.app",
-    featured: false,
+    githubUrl: "https://github.com/Akfahd123",
+    featured: true,
     category: "Frontend",
     stats: [
-      { label: "Type Safety", value: "100% TypeScript" },
-      { label: "Animation", value: "Framer Motion" },
-      { label: "Speed", value: "Instant UI" }
+      { label: "Type", value: "Open-Source" },
+      { label: "Stack", value: "HTML / CSS / JS" },
+      { label: "Focus", value: "Responsive UX" }
     ]
   }
 ];
